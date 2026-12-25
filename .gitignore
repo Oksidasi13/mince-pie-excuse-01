@@ -1,0 +1,7 @@
+# Generated entry output
+output/
+entry.txt
+
+# Local tooling noise
+node_modules/
+.DS_Store
